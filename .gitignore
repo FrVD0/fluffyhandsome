@@ -9,3 +9,6 @@ series/*/*.png
 series/*/*.PNG
 series/*/*.jpg
 series/*/*.jpeg
+
+# Private working files (not part of the site)
+site-copy-review.xlsx
